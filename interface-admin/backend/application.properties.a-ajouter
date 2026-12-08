@@ -1,0 +1,15 @@
+
+#-----Envoi d'images (photos des biens, scans des pieces)------
+# Dossier ou les images sont rangees (cree automatiquement). Servies sur http://localhost:8080/uploads/<nom>
+app.uploads.dir=uploads
+spring.servlet.multipart.max-file-size=5MB
+spring.servlet.multipart.max-request-size=6MB
+
+#-----Premier administrateur------
+# Au demarrage, si AUCUN compte ADMIN n'existe, celui-ci est cree (ensuite, un ADMIN peut en creer d'autres : POST /api/utilisateurs/administrateurs).
+# A changer avant une vraie mise en ligne. Retirez app.admin.email ou app.admin.password pour desactiver.
+app.admin.email=admin@immobilier.test
+app.admin.password=Passw0rd!
+app.admin.nom=Admin
+app.admin.prenom=Systeme
+app.admin.tel=0700000000
